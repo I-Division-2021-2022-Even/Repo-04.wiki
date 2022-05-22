@@ -12,7 +12,7 @@ https://youtu.be/HqL0RoWW7i4
 https://youtu.be/Q3GAazo7xTc
 
 ## Mechanism:
-Useless machine has a function of entertainment.
+Useless machine has a function of entertainment. when the user on the switch a skull comes out and say something after few minutes a finger like projection comes out and turn off the switch and then skull go inside into the box.
 ### Images
 
 ![image](https://user-images.githubusercontent.com/105065125/169683160-d292589b-631a-401b-beff-7949330b8ac0.png)
