@@ -1,6 +1,6 @@
 # # Useless machine with skull
 ## source: YouTube 
-compounds useless box, small gear motor, skull , switches, buttons, 
+compounds useless box, small gear motor, skull , switches, buttons, blink lights. 
 
 ### Link
 https://youtu.be/HqL0RoWW7i4
