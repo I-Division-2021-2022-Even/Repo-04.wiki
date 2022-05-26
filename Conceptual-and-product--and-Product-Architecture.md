@@ -12,6 +12,7 @@
 
 # 2.2 Function Tree
 
+![image](https://user-images.githubusercontent.com/105122638/170547165-c8cad7d3-c95b-43a2-a2e4-6d6225190f91.png)
 
 
 
